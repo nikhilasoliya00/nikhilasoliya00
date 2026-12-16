@@ -12,6 +12,8 @@ Data analyst with an Electrical Engineering degree, moving towards analytics eng
 | [Bank Loan dbt Warehouse](https://github.com/nikhilasoliya00/Bank-Loan-dbt-Warehouse) | The same loan logic rebuilt as tested dbt models | dbt, DuckDB |
 | [India Air Quality ELT](https://github.com/nikhilasoliya00/India-Air-Quality-ELT) | Hourly air quality pipeline for six cities with quality checks | Airflow, Python, SQL |
 | [A/B Testing Decision Toolkit](https://github.com/nikhilasoliya00/AB-Testing-Decision-Toolkit) | Planning and analysing experiments without fooling yourself | Python, SciPy |
+| [LLM Cost Analytics](https://github.com/nikhilasoliya00/LLM-Cost-Analytics) | Where AI/LLM spend goes, what is wasted and what a savings plan is worth | SQL, Python |
+| [Rooftop Solar Savings Estimator](https://github.com/nikhilasoliya00/Rooftop-Solar-Savings-Estimator) | Solar energy, savings and payback in 8 Indian cities from 10 years of sunshine data | SQL, Python |
 
 ## Tech Stack
 
