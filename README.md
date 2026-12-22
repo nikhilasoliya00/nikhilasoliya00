@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil Asoliya
 
-Data analyst with an Electrical Engineering degree, moving towards analytics engineering. I like turning raw data into decisions a business team can act on, and I am learning how to build the pipelines that feed those decisions.
+Data analyst with an Electrical Engineering degree, moving towards analytics engineering. I like turning raw data into decisions a business team can act on and building the pipelines that feed those decisions.
 
 ## Projects
 
@@ -19,7 +19,7 @@ Data analyst with an Electrical Engineering degree, moving towards analytics eng
 
 - **Analysis:** Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn), SQL
 - **Dashboards:** Power BI, DAX
-- **Data engineering (learning):** Apache Airflow, dbt, DuckDB, GitHub Actions
+- **Data engineering:** Apache Airflow, dbt, DuckDB, GitHub Actions
 
 ## Contact
 
